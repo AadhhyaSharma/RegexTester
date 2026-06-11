@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>RegexTester</title><link rel="stylesheet" href="styles/main.css"/></head>
+<body>
+<div id="app">
+  <header class="topbar"><span class="logo">⚡ RegexTester</span>
+    <div class="controls">
+      <select id="preset-select"><option value="">-- Presets --</option></select>
+      <button id="btn-cheatsheet">Cheatsheet</button>
+    </div>
+  </header>
+  <div class="main">
+    <div class="regex-row">
+      <span class="slash">/</span>
+      <input id="regex-input" placeholder="Enter regex pattern…" autocomplete="off" spellcheck="false"/>
+      <span class="slash">/</span>
+      <input id="flags-input" value="gi" maxlength="6" class="flags-input" title="Flags: g i m s u"/>
+      <span id="regex-status" class="status-ok">✓ Valid</span>
+      <button id="btn-clear-regex">✕</button>
+    </div>
+    <div class="test-area">
+      <div class="pane-label">Test String <span id="match-count"></span></div>
+      <div id="test-display" class="test-display" contenteditable="false"></div>
+      <textarea id="test-input" placeholder="Enter test string…"></textarea>
+    </div>
+    <div class="bottom-panels">
+      <div class="matches-panel">
+        <div class="pane-label">Matches</div>
+        <div id="matches-list"></div>
+      </div>
+      <div class="groups-panel">
+        <div class="pane-label">Groups</div>
+        <div id="groups-list"></div>
+      </div>
+      <div class="replace-panel">
+        <div class="pane-label">Replace</div>
+        <input id="replace-input" placeholder="Replacement string…" />
+        <button id="btn-replace">Replace All</button>
+        <div id="replace-output" class="replace-output"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="cheatsheet-modal" class="modal hidden">
+  <div class="modal-inner">
+    <h2>Regex Quick Reference</h2>
+    <table><tr><th>Pattern</th><th>Matches</th></tr>
+    <tr><td>.</td><td>Any character (except newline)</td></tr>
+    <tr><td>\d / \D</td><td>Digit / Non-digit</td></tr>
+    <tr><td>\w / \W</td><td>Word char / Non-word</td></tr>
+    <tr><td>\s / \S</td><td>Whitespace / Non-whitespace</td></tr>
+    <tr><td>^</td><td>Start of string</td></tr>
+    <tr><td>$</td><td>End of string</td></tr>
+    <tr><td>*</td><td>0 or more</td></tr>
+    <tr><td>+</td><td>1 or more</td></tr>
+    <tr><td>?</td><td>0 or 1</td></tr>
+    <tr><td>{n,m}</td><td>Between n and m times</td></tr>
+    <tr><td>[abc]</td><td>Character class</td></tr>
+    <tr><td>(abc)</td><td>Capture group</td></tr>
+    <tr><td>(?:abc)</td><td>Non-capture group</td></tr>
+    <tr><td>a|b</td><td>a or b</td></tr>
+    <tr><td>\b</td><td>Word boundary</td></tr>
+    </table>
+    <button id="cheatsheet-close">Close</button>
+  </div>
+</div>
+<script src="src/engine.js"></script>
+<script src="src/highlight.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
