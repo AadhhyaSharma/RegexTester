@@ -1,3 +1,7 @@
+## 🚀 Live Demo: [RegexTester](https://ishaansharmathedev.github.io/RegexTester/)
+
+> Try it in your browser: **[https://ishaansharmathedev.github.io/RegexTester/](https://ishaansharmathedev.github.io/RegexTester/)**
+
 # RegexTester
 
 Live regex testing tool with match highlighting, group capture display, 10 built-in presets, and replace mode.
